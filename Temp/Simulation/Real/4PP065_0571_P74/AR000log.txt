@@ -1,0 +1,21 @@
+Mon Nov 23 17:05:59 2026
+COPYRIGHT (C) B&R Industrial Automation GmbH
+
+Mon Nov 23 17:05:59 2026
+No ARsim registration found!
+
+Mon Nov 23 17:05:59 2026
+InstanceName: 01dd7b53c451f370
+
+Mon Nov 23 17:05:59 2026
+WorkingDirectory: C:\Users\admin\Desktop\SSDA_LR3\Temp\Simulation\Real\4PP065_0571_P74\
+
+Mon Nov 23 17:05:59 2026
+COMMAND_COLDSTART
+
+Mon Nov 23 17:06:02 2026
+Version: D4.52
+
+Mon Nov 23 17:07:23 2026
+COMMAND_TERMINATE
+
